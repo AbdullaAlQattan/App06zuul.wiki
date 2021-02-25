@@ -85,18 +85,18 @@ These walkthroughs should include*
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 
-1.
-2.
-3.
+1. I missed closing brackets so which made it harder for the application to understand the code and frustrated me.
+2. The code wasn't well organized in the beginning.
+3. Time was wasted a lot on finding a software.
 
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
 
-1.
-2.
-3.
-4.
-5.
+1. They're could be higher levels so the game gets harder and harder and lasts longer.
+2. A selection of characters.
+3. Could add a pause button
+4. More types of food
+5. Food which gives time extentions
 
 
 
