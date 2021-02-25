@@ -84,8 +84,20 @@ These walkthroughs should include*
 ![Example Game](https://github.com/AbdullaAlQattan/App06zuul/blob/main/Images/Screenshot%202021-02-25%20at%2015.10.44.png)
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
+
+1.
+2.
+3.
+
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
+
+1.
+2.
+3.
+4.
+5.
+
 
 
 
