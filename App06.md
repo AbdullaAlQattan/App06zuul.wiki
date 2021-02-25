@@ -20,9 +20,10 @@ Also, the game is equipt with a timer so when the time runs out its game over as
 *[Start by creating a GitHub repository by Using This BlueJ Template](https://github.com/BNU-CO452/App06-Zuul)*    
 *[Start by creating a GitHub repository by Using This IntelliJ Ultimate IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
 ## Description (10 Marks)
-*The student should replace this description with a full description of the completed game* 
-   
-This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
+
+The game is based on a player which you are able to move using the arrow keys on your device using a variety amount of code and you gather points by collecting the foods and whenever you hit a bomb its game over you only have 60s.
+
+
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
 * [Colossal Cave Adventure Short Play](https://www.youtube.com/watch?v=sfGrPM5Bxeo&ab_channel=FridayNightArcade)   
 * [Colossal Cave Adventure Clone GitHub Repo](https://www.youtube.com/watch?v=UFu1WGJP6rQ&ab_channel=RedHatDeveloper)  
@@ -58,19 +59,20 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | Up  | "arrow key pointing upwards" | Moves up |  | |    
+| 02 | Down | "arrow key pointing downwards" | Moves down |  | |    
+| 03 | Right  | "arrow key pointing right side" | Moves towards the right |  | |
+| 04 | Left  | "arrow key pointing left side" | Moves towards the left |  | | 
+| 05 | Gather foods  | "moves in front of the item" | Points increase |  | | 
+| 04 | Gathers bombs  | "moves in front of the item" | Game over |  | |    
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
-1. Going into each of the rooms
-2. Winning the game
-3. Loosing the game
-4. Picking up each item
-5. Using each item
-6. Using each command word
-7. Updating the player status and score
+1. Moving the player using the arrow keys.
+2. Gathering as many points as you can in 60s.
+3. To gain more points you need to collect different types of food.
+4. Losing the game by hitting the bomb.
+5. When the timer runs out its game over
    
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 ## Programming Issues (20 marks for 10 issues)
