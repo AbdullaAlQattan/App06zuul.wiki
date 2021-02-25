@@ -74,7 +74,10 @@ These walkthroughs should include*
 4. Losing the game by hitting the bomb.
 5. When the timer runs out its game over
    
-![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
+![Example Game](https://github.com/AbdullaAlQattan/App06zuul/blob/main/Images/Screenshot%202021-02-25%20at%2015.09.08.png)
+![Example Game](https://github.com/AbdullaAlQattan/App06zuul/blob/main/Images/Screenshot%202021-02-25%20at%2015.09.08.png)
+![Example Game](https://github.com/AbdullaAlQattan/App06zuul/blob/main/Images/Screenshot%202021-02-25%20at%2015.09.08.png)
+![Example Game](https://github.com/AbdullaAlQattan/App06zuul/blob/main/Images/Screenshot%202021-02-25%20at%2015.09.08.png)
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
